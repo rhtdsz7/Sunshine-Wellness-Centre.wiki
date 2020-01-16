@@ -1,0 +1,13 @@
+Welcome to the Sunshine-Wellness-Centre wiki!
+Drug addiction treatment centres in India offer many life-changing treatments. Effective treatment is possible only when these centres understand the addicts' unique needs and sensitivities. A successful rehab program is one that provides an improved quality of life as well as a sharp reduction in negative impacts, both for the addict and for the loved ones.
+
+Patients of Sunshine Wellness rehab centre in Mumbai experience various therapies that will help them come out of their addiction and get back on the right track. The main aim of the centre is to create a different and positive environment. This environment can be maintained only if the staff is well-informed about the nature of the addiction and its treatment.
+
+Most of the drug addiction treatment centres in India offer various rehabilitation therapies. The programs may include psychotherapy and counselling, cognitive behavioural therapy, vocational therapy, motivational counselling, conflict resolution training, reintegration skills, family therapy, and educational and recreational counselling. One of the main aims of the Sunshine Wellness centre is to engage the addict and develop a friendly relationship between them and the staff.
+
+One of the most sought-after therapies in drug addiction treatment centres in India is the empowerment and conditioning course. This course helps the patient to find ways to change the negative impact of his/her addiction on the life of others. It helps the patient to move beyond their addiction and create a more positive impact on the lives of others. This training is also known as the cause-and-effect program.
+
+The next course is the body detoxification program. The patient is trained to take all the medications he/she takes for his/her addiction separately and is taught the importance of drinking herbal medicine, fasting, and whole-body detoxification. In the body detoxification program, the addict learns how to exercise the muscles, correct the body condition, eat healthy, and eliminate toxins. Another course is the social change program, which helps the patient develop better connections with his/her family and peers. This course helps the patient cope with his/her addiction and provides the support and motivation he/she needing to progress in his/her recovery.
+
+Sunshine Wellness Centre in India offer a wide range of alternative therapies for the addict. But mostly also provide some form of medical assistance to their patients. These sessions focus on various treatment methods for different types of addiction and include medications, psychotherapy, occupational therapy, personality development, and cognitive behavioural therapy.
+
